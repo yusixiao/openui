@@ -48,7 +48,7 @@ public struct OpenUIComponentMacro: ExtensionMacro, MemberMacro, MemberAttribute
                                  providingAttributesFor member: some DeclSyntaxProtocol,
                                  in context: some MacroExpansionContext) throws -> [AttributeSyntax] {
         guard isBody(member), read(node, decl, SilentContext(context)) != nil else { return [] }
-        return ["@_OpenUIBody"]
+        return []
     }
 
     /// The view's `body`: one computed instance `var body`.
